@@ -1,0 +1,22 @@
+.container { max-width: 600px; margin: 0 auto; padding: 20px; }
+.profile-card { 
+    border: 2px solid #333; 
+    padding: 20px; 
+    margin: 20px 0; 
+    border-radius: 10px;
+    text-align: center;
+}
+.profile-card img { 
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    object-fit: cover;
+}
+.controls { margin: 20px 0; }
+.controls input, .controls button { 
+    margin: 5px; 
+    padding: 8px; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.hidden { display: none; }

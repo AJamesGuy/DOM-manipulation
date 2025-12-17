@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="light_mode.css" id="theme-link">
+    <script src="profile_card.js" defer></script>
+    <title>Profile Card Builder</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Profile Card Builder</h1>
+        
+        <div class="controls">
+            <input type="text" id="name-input" placeholder="Enter name">
+            <input type="text" id="title-input" placeholder="Enter job title">
+            <input type="text" id="bio-input" placeholder="Enter bio">
+            <button id="update-card">Update Card</button>
+            <button id="toggle-theme">Toggle Theme</button>
+        </div>
+        
+        <div id="profile-card" class="profile-card">
+            <img id="profile-image" src="https://media.istockphoto.com/id/1327592420/vector/default-avatar-photo-placeholder-icon-grey-profile-picture-business-man.jpg?s=612x612&w=0&k=20&c=aAIjqieKoc81QA6iaU4Yq40v_iAjJuYhstSgWy75r2k=" alt="Profile Image">
+            <h2 id="profile-name">Your Name</h2>
+            <h3 id="profile-title">Your Title</h3>
+            <p id="profile-bio">Your bio goes here...</p>
+        </div>
+        <div id="counter-div" class="counter"></div>
+    </div>
+</body>
+</html>

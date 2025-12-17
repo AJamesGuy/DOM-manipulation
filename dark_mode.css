@@ -1,0 +1,38 @@
+.container { max-width: 600px; margin: 0 auto; padding: 20px; }
+.profile-card { 
+    border: 2px solid #ffffff; 
+    padding: 20px; 
+    margin: 20px 0; 
+    border-radius: 10px;
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+.profile-card img { 
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    object-fit: cover;
+}
+.controls { margin: 20px 0; }
+.controls input, .controls button { 
+    margin: 5px; 
+    padding: 8px; 
+    border: 1px solid #000000;
+    border-radius: 4px;
+    color: white;
+    background-color: #333;
+}
+.hidden { display: none; }
+
+head, body {
+    background-color: #525a5f;
+}
+
+h1 {
+    color: rgb(196, 196, 196);
+}
+
+.counter {
+    color: white;
+}
